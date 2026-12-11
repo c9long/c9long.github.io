@@ -41,6 +41,13 @@ const CONFIG = {
           link: 'https://lc-game.c9long.workers.dev/',
         },
         {
+          title: 'Better Theatre for YouTube',
+          description:
+            "A Chrome extension that replaces YouTube's theatre mode with a full-window player and a collapsible side panel for chat, comments and recommendations. Published on the Chrome Web Store.",
+          imageUrl: '/better-theatre.png',
+          link: 'https://chromewebstore.google.com/detail/better-theatre-for-youtub/dagdjefgckkhcflipnpephdagdgimpip',
+        },
+        {
           title: 'Deprecate Legacy Authentication',
           description:
             'Deprecated legacy authentication into the main Clio customer application (Clio Manage), which was later used to also deprecate Clio Grow. This allowed for future IAM security policies, such as mandatory MFA to be enforced as all users were successfully migrated to a unified Identity service.',

@@ -48,6 +48,20 @@ const CONFIG = {
           link: 'https://chromewebstore.google.com/detail/better-theatre-for-youtub/dagdjefgckkhcflipnpephdagdgimpip',
         },
         {
+          title: "LinkedList's Wallpaper Tool",
+          description:
+            'Animated wallpapers for Windows 10/11 that sit behind the desktop icons: video, image, web, GLSL shader and layered-scene wallpapers, with playlists, per-monitor settings, audio-reactive scenes, and built-in scene and shader editors. Electron with a native Win32 bridge.',
+          imageUrl: '/wallpaper-tool.png',
+          link: 'https://github.com/c9long/linkedlist-wallpaper-tool',
+        },
+        {
+          title: 'Civilization Chess',
+          description:
+            'A four-player chess variant on a 16×16 board with nine civilizations, bots at selectable strength, multiplayer lobbies and ranked Elo. Rust rules engine compiled to WASM and shared by browser, server and bots; React + PixiJS client; Node + Colyseus server.',
+          imageUrl: '/civ-chess.png',
+          link: 'https://github.com/c9long/chess_game',
+        },
+        {
           title: 'Deprecate Legacy Authentication',
           description:
             'Deprecated legacy authentication into the main Clio customer application (Clio Manage), which was later used to also deprecate Clio Grow. This allowed for future IAM security policies, such as mandatory MFA to be enforced as all users were successfully migrated to a unified Identity service.',

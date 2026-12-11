@@ -122,16 +122,16 @@ const CONFIG = {
   ],
   experiences: [
     {
-      company: 'Optimize Financial Group',
-      position: 'Full-Stack Software Developer',
-      from: 'September 2026',
+      company: 'Aelven',
+      position: 'Software Engineer',
+      from: 'November 2026',
       to: 'Present',
     },
     {
-      company: 'Stealth AI Startup',
-      position: 'Software Developer (Contract)',
+      company: 'Aelven',
+      position: 'Software Engineer (Contract)',
       from: 'June 2026',
-      to: 'Present',
+      to: 'November 2026',
     },
     {
       company: 'Clio',
